@@ -1,0 +1,11 @@
+name: upll
+main: com.upll.UpllPlugin
+version: 1.0.0
+api-version: 1.20
+depend:
+  - FastAsyncWorldEdit
+  - Terraplusminus
+commands:
+  upll:
+    description: 執行 Terraplusminus 的 /tpll，然後執行 FastAsyncWorldEdit 的 //up 1
+    usage: /upll <座標> [高度]
